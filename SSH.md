@@ -8,4 +8,4 @@ It outputs
 Generating public/private rsa key pair.
 Enter file in which to save the key (YOURPATH/.ssh/id_rsa):
 ```
-so now you can name your key like yourname@something
+So now you can name your key like yourname@something
