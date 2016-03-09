@@ -1,4 +1,4 @@
-Open ~/.bash_profile in your favorite editor and add the following content to the bottom.
+Open ```~/.bash_profile``` in your favorite editor and add the following content to the bottom.
 ```shell
 # Git branch in prompt.
 
