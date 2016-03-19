@@ -28,9 +28,23 @@ resolution 'angular', '1.5'
 bundle exec rake bower:install
 ```
 
+- add Angular to js asset pipeline
+
 # Test if it works
 
-- Add angular test controller
+- Add Angular test route
+
+```
+```
+- Add Angular test controller
+```
+```
+- Add Angular index view
+```
+```
+- Add Angular test js file
+
+
 
 
 
