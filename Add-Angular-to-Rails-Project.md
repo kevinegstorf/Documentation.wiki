@@ -58,6 +58,13 @@ end
 ```
 angular.module('angular_test',[ ]);
 ```
+Start server
+
+```
+rails server
+```
+checkout this page
+http://localhost:3000/angular_test
 
 
 
