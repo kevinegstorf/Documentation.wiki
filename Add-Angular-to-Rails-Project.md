@@ -64,8 +64,7 @@ Start server
 rails server
 ```
 checkout this page
-http://localhost:3000/angular_test
-
+[http://localhost:3000/angular_test]('http://localhost:3000/angular_test')
 
 
 
