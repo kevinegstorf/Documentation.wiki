@@ -36,9 +36,15 @@ then setup the database on heroku run
 heroku run rake db:migrate
 ```
 
+check the console
+
+```
+heroku run rails c
+```
 to open up the app from the terminal in a browser run
 
 ```
 heroku open
 ```
+
 
