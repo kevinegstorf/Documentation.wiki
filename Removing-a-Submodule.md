@@ -1,0 +1,1 @@
+[Removing a Submodule](https://davidwalsh.name/git-remove-submodule)
