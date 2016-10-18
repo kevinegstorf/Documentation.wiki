@@ -15,3 +15,9 @@ copy key:
 ```
 pbcopy < ~/.ssh/id_dsa.pub
 ```
+
+adding key to Github
+
+``` 
+ssh-add ~/.ssh/id_rsa
+```
