@@ -1,10 +1,10 @@
-#Courses and Books 2016 /2017
-
 #future stuff 
 ## data structures and algorithms
 - [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
 - [interviewcake](https://www.interviewcake.com/)
 - [leetcode](https://leetcode.com/)
+
+#Courses and Books 2016 /2017
 
 ## Courses
 
