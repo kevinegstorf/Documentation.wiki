@@ -1,0 +1,33 @@
+#Courses and Books 2016 /2017
+
+#future stuff 
+## data structures and algorithms
+- [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
+- [interviewcake](https://www.interviewcake.com/)
+- [leetcode](https://leetcode.com/)
+
+## Courses
+
+**To Do**
+
+- [Metaprogramming Ruby 2
+Program Like the Ruby Pros](https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2) (book) 
+ Februari March
+
+- [Using Docker](http://shop.oreilly.com/product/0636920035671.do)(book)  April May
+- Something with SQL June
+
+**In Progress**
+- node.js course udemy
+- [Programming Ruby 1.9 & 2.0 (4th edition)](https://pragprog.com/book/ruby4/programming-ruby-1-9-2-0) (book)  December Januari
+- pragmatic programmer part 2 course  November
+- [Node Course](https://www.udemy.com/learn-nodejs-by-building-10-projects/learn/v4/content)
+- [ruby tapas](http://www.rubytapas.com/) (course) Daily video
+- [Redux](https://learnredux.com/) (course) ??
+
+**Done**
+- [Rails 4 Test Perscriptions](https://pragprog.com/book/nrtest2/rails-4-test-prescriptions) (book) just the Rspec part October November
+- pragmatic programmer part 1 course October November
+- [ES6](https://es6.io/) (course) September October
+- [javascript](http://javascriptbook.com/) (book) finished second week august
+- [the pragmatic programmer]() (book) this summer
