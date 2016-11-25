@@ -3,6 +3,7 @@
 - [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
 - [interviewcake](https://www.interviewcake.com/)
 - [leetcode](https://leetcode.com/)
+- [algo book](https://www.bol.com/nl/p/introduction-to-algorithms/1001004006828910/?suggestionType=typedsearch) 
 
 #Courses and Books 2016 /2017
 
