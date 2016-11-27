@@ -1,5 +1,6 @@
 #future stuff 
 - https://stackskills.com/courses
+
 ## data structures and algorithms
 - [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
 - [interviewcake](https://www.interviewcake.com/)
