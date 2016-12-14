@@ -1,3 +1,21 @@
+#Udemy Plan
+
+## to do order
+- rails testing
+- 8 rails apps in 30 days 
+- docker on aws
+- complete docker course
+- advanced ruby course
+- node js course that i started
+- other node course
+
+## doing
+- shell
+
+## done
+
+- js understanding the weird parts
+
 #future stuff 
 - https://stackskills.com/courses
 
