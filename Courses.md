@@ -1,3 +1,14 @@
+
+#future stuff 
+- more on data structures and algorithms
+- [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
+- [interviewcake](https://www.interviewcake.com/)
+- [leetcode](https://leetcode.com/)
+- https://stackskills.com/courses
+- [algo book](https://www.bol.com/nl/p/introduction-to-algorithms/1001004006828910/?suggestionType=typedsearch) 
+- https://cs50.harvard.edu/
+
+#Courses and Books 2016 /2017
 #Udemy Plan
 
 ## to do order
@@ -15,14 +26,6 @@
 ## done
 
 - js understanding the weird parts
-
-#Courses and Books 2016 /2017
-
-#future stuff 
-## data structures and algorithms
-- [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
-- [interviewcake](https://www.interviewcake.com/)
-- [leetcode](https://leetcode.com/)
 
 ## Courses
 - [ruby tapas](http://www.rubytapas.com/) (course) Daily video
@@ -57,18 +60,8 @@ Program Like the Ruby Pros](https://pragprog.com/book/ppmetr2/metaprogramming-ru
 - [javascript](http://javascriptbook.com/) (book) finished second week august
 - [the pragmatic programmer]() (book) this summer
 
-#future stuff 
-- https://stackskills.com/courses
-
-## data structures and algorithms
-- [coderust](https://www.educative.io/collection/5642554087309312/5679846214598656) 
-- [interviewcake](https://www.interviewcake.com/)
-- [leetcode](https://leetcode.com/)
-- [algo book](https://www.bol.com/nl/p/introduction-to-algorithms/1001004006828910/?suggestionType=typedsearch) 
-- https://cs50.harvard.edu/
 
 
 
-## done
 
-- js understanding the weird parts
+
