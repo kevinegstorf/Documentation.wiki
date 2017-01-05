@@ -27,9 +27,13 @@ when this is set you can see what objects , classes, methods and instance variab
 
 ok next up is the command cheat sheet to see which commands you can use to look at the code:
 
-what to check  | command for checking it
-------------- | -------------
-instance variables | instance_variables
+instance_variables shows the instance variables
+methods shows the methods
+ls lists 
+nesting shows where you are 
+exit moves up one class like cd ..
+cd you can use cd to go into 
+
 
 
 
