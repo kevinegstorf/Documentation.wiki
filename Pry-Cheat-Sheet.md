@@ -6,7 +6,10 @@ to set a breakpoint add this line of code in the file were you want to set it:
 
 `binding.pry`
 
-it could out output something like this in the shell:
+just run the rails server.
+the shell output will stop at the breakpoint that you have set.
+
+it could output something like this in the shell:
 
 ```
      1: module RmOidcEngine
@@ -19,6 +22,16 @@ it could out output something like this in the shell:
      8:     before_action :check_authorization_redirect
      9: 
 ```
+
+when this is set you can see what objects , classes, methods and instance variables are available up to this breakpoint.
+
+ok next up is the command cheat sheet to see which commands you can use to look at the code:
+
+what to check  | command for checking it
+------------- | -------------
+instance variables | instance_variables
+
+
 
 
 
