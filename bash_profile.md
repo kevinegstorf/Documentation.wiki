@@ -40,7 +40,7 @@ export PATH="$HOME/.yarn/bin:$HOME/.npm-packages/bin:$PATH"
 # for GO programming
 export GOROOT="/usr/local/Cellar/go"
 export GOPATH="$HOME/Documents/go_workspace"
-export PATH="$HOME/Documents/go/bin:$PATH"
+export PATH="$HOME/Documents/go_workspace/bin:$PATH"
 
 # for GO APP ENGINE
 export PATH="/usr/local/go_appengine:$PATH"
