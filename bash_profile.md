@@ -38,9 +38,9 @@ export PATH=$HOME/local/node/bin:$PATH
 export PATH="$HOME/.yarn/bin:$HOME/.npm-packages/bin:$PATH"
 
 # for GO programming
-export GOROOT="/usr/local/Cellar/go"
-export GOPATH="$HOME/Documents/go_workspace"
-export PATH="$HOME/Documents/go_workspace/bin:$PATH"
+export GOROOT="/usr/local/Cellar/go/1.7.1/libexec"
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOPATH/bin
 
 # for GO APP ENGINE
 export PATH="/usr/local/go_appengine:$PATH"
