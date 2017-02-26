@@ -1,3 +1,4 @@
+```bash
 # echo Welcome Back! | figlet | lolcat
 # cat unicorn | lolcat
 if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi
@@ -44,3 +45,4 @@ export PATH="$HOME/Documents/go/bin:$PATH"
 # for GO APP ENGINE
 export PATH="/usr/local/go_appengine:$PATH"
 source ~/.bashrc
+```
