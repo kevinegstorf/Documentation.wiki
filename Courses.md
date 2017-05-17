@@ -1,3 +1,28 @@
+## this year
+- finish current rails course 3 weeks
+- elixir course 6 weeks
+- thisiscs50 complete it 11 weeks na de vakantie
+- super learning course practice more chunking 8 weeks
+- start machine learing course 10 weeks
+
+
+##Project
+- courses planner
+
+##Extra Sources
+- consider taking rubytapas 
+
+
+32 total this year
+32 weeks
+<hr>
+52 weeks
+
+## next year
+
+- MBA course 6 weeks
+- tape reading 4 weeks
+- forex courses
 
 #future stuff 
 - more on data structures and algorithms
